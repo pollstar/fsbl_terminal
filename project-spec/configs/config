@@ -193,7 +193,7 @@ CONFIG_YOCTO_MACHINE_NAME="zynq-generic"
 #
 # Yocto board settings 
 #
-CONFIG_YOCTO_BOARD_NAME=""
+CONFIG_YOCTO_BOARD_NAME="fsbl_terminal"
 CONFIG_YOCTO_BOARD_VARIANT_NAME=""
 
 #
