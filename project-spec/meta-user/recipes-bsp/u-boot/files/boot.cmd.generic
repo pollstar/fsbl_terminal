@@ -1,0 +1,6 @@
+setenv bootargs "console=ttyPS0,115200 earlycon=cdns,mmio,0xe0001000,115200n8 ignore_loglevel root=/dev/ram0 rw"
+
+load mmc 0 0x00200000 zImage
+load mmc 0 0x08000000 system.dtb
+
+bootz 0x00200000 - 0x08000000
